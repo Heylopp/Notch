@@ -1,0 +1,2 @@
+// Copy to PhoneToken.local.h (git-ignored) and choose your own secret: letters and digits only.
+constexpr const char* PHONE_TOKEN = "yourOwnRandomLettersAndDigits";
