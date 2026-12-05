@@ -31,3 +31,4 @@ detection is stubbed out (see `Notch/MediaMonitorStub.cpp`).
 ## License
 
 GPL-3.0, see `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+<img width="513" height="119" alt="fdsfsdfsd" src="https://github.com/user-attachments/assets/8779e360-dd89-4df2-b7da-208769a0027f" />
